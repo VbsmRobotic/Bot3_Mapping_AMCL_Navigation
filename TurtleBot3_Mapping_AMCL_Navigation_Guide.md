@@ -1,5 +1,11 @@
 # TurtleBot3 Mapping, AMCL, and Navigation - Complete Guide
 
+**Author:** Vahid Behtaji  
+**Maintainer:** Vahid Behtaji  
+**Email:** vahidbehtaji2013@gmail.com  
+**Version:** 1.0.0  
+**Date:** 2025_01_26  
+
 ## Overview
 This guide provides a comprehensive, step-by-step process for TurtleBot3 mapping, localization (AMCL), and navigation using ROS2 Humble.
 
